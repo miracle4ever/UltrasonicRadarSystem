@@ -2,7 +2,7 @@
 An Arduino project that moves a servo back and forth with an ultrasonic sensor attached and prints the angle and distance to the Serial Monitor.
 
 ## Demo Video
-- YouTube: `(https://youtu.be/iI6t3QhSgSI)`
+- YouTube: (https://youtu.be/iI6t3QhSgSI)
 
 ## How It Works
 - A servo sweeps between `15°` and `165°` in small steps (`30 ms` per step).
